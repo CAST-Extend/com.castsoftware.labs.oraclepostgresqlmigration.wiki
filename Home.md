@@ -4,26 +4,6 @@ Welcome to the com.castsoftware.labs.oraclepostgresqlmigration wiki!
 The extension is published under GNU LGPL v3 open source license
 
 ***
-
-# Table of content
-- [Introduction](#introduction)
-- [In what situation should you install this extension?](#situation)
-- [CAST AIP versions compatibility](#aipcompatibility)
-- [Supported DBMS servers](#supporteddbms)
-- [Configuration instructions](#configuration)
-- [Operation instructions](#Operation)
-   - [Source preparation and analysis configuration instructions](#preparation)
-   - [Analysis processing](#analysis)
-   - [Checks to be performed upon analysis](#checks)
-- [What results can you expect?](#expect)
-   - [List of custom objects](#objects)
-   - [List of links between custom objects](#links)
-   - [Sample graphical view in Enlighten](#graphical)
-   - [List of quality rules](#rules)
-- [Known issues](#KnownIssues)
-- [Limitations and potential enhancements](#limitations)
-- [Release Notes](#rn)
-
 # Introduction
 This extension adds support for **Oracle** .sql , *.java , *.properties file, shell and perl scripts.
 It manages the following aspects:
