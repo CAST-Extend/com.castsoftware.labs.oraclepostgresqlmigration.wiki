@@ -52,8 +52,8 @@ This extension is compatible with the following versions :
 
 |  version   | Supported | Comment |
 | -----------------------------|:---------:|:--------|
-| IBM ORACLE for LUW, z/OS and OS/400 11.x, 10.x, 9.x, 8.x and 7.x      |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
-| Postgresql 13.x, 12.x, 11.x, 10.x and 9.x     |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| Oracle 19c, 18c, 12c, 11g, 10g and 9i      |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
+| PostgreSQL 14.x, 13.x, 12.x, 11.x, 10.x and 9.x     |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 
 # CAST AIP compatibility
 
