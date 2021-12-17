@@ -120,7 +120,7 @@ None
 
 # Known issues
 
-- None reported
+- Extension doesnot support of Oracle DB files delivered as UAX source files.
 
 
 # Limitations and potential enhancements
