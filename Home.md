@@ -100,7 +100,7 @@ Extension  will work  at application level (after all analyzers)
 
 # What results can you expect?
 Support for Postgresql ORACLE migration and code reference line
-![](https://github.com/CAST-Extend/com.castsoftware.labs.DB2Postgresqlmigration/blob/master/dashboard.png)
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclepostgresqlmigration/main/Dashboard.JPG)
 
 ## List of custom objects: 
 None
