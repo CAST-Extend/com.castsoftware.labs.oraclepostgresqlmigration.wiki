@@ -1,4 +1,4 @@
-Welcome to the com.castsoftware.labs.oraclepostgresqlmigration wiki!
+Welcome to the com.castsoftware.labs.oraclePostgreSQLmigration wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
@@ -7,7 +7,7 @@ The extension is published under GNU LGPL v3 open source license
 # Introduction
 This extension adds support for **Oracle** .sql , *.java , *.properties file, shell and perl scripts.
 It manages the following aspects:
-* Create property for the code line to address the modified specification of ORACLE to Postgresql 
+* Create property for the code line to address the modified specification of ORACLE to PostgreSQL 
 * Application reference pattern  ***.sql** ,***.java** , ***.properties**, shell and perl files
 * Reference pattern  pre-defined in  xml config  file  of the extension. 
 
@@ -25,15 +25,15 @@ Reference pattern pre-defined in xml config file propertiesfileSearch tag of the
 * 	Rulename(pre-defined in the extension) 
 
 It manages the following aspects:
-* Create a property for following ORACLE Ref in SQL code to help Postgresql code specification:
-  - Modified Built-In functions between ORACLE & Postgresql
-  - Modified Data Types  between ORACLE & Postgresql
-    Modified language expressions between ORACLE & Postgresql
+* Create a property for following ORACLE Ref in SQL code to help PostgreSQL code specification:
+  - Modified Built-In functions between ORACLE & PostgreSQL
+  - Modified Data Types  between ORACLE & PostgreSQL
+    Modified language expressions between ORACLE & PostgreSQL
    
 
   
 # In what situation should you install this extension?
-This extension is a client-specific User community extension,  When your application needs ORACLE to Postgresql migration and has **.SQL** file especially need to capture a list of code lines that need to be refactored during migration progress and sizing.
+This extension is a client-specific User community extension,  When your application needs ORACLE to PostgreSQL migration and has **.SQL** file especially need to capture a list of code lines that need to be refactored during migration progress and sizing.
 
 ## Use cases
 
@@ -75,7 +75,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 # Configuration instructions
 
-Once registered (Manage Extension with Server Manager), this extension process .SQL ORACLEPostgresql migration after analysis in Application unit.
+Once registered (Manage Extension with Server Manager), this extension process .SQL ORACLEPostgreSQL migration after analysis in Application unit.
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.ORACLEoraclemigration/master/ibmdb.png)
 
 * Save settings
@@ -94,28 +94,28 @@ Extension  will work  at application level (after all analyzers)
    
 
 * Check Application Unit content
-   ![](https://github.com/CAST-Extend/com.castsoftware.labs.ORACLEPostgresqlmigration/blob/master/log.png)
+   ![](https://github.com/CAST-Extend/com.castsoftware.labs.ORACLEPostgreSQLmigration/blob/master/log.png)
   * properties created will be reported in the log. The content will also reflect this.
     
 
 # What results can you expect?
-Support for Postgresql ORACLE migration and code reference line
-![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclepostgresqlmigration/main/Dashboard.JPG)
+Support for PostgreSQL ORACLE migration and code reference line
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.oraclePostgreSQLmigration/main/Dashboard.JPG)
 
 ## List of custom objects: 
 None
 ## List of links between custom objects:
 None
 ## Sample graphical view in Enlighten:
-![](https://github.com/CAST-Extend/com.castsoftware.labs.DB2Postgresqlmigration/blob/master/fetchCapture.PNG)
+![](https://github.com/CAST-Extend/com.castsoftware.labs.DB2PostgreSQLmigration/blob/master/fetchCapture.PNG)
 
 ## List of quality rules 
 *  Built-in SQL Functions need to be refactored.
-*  Converting SQL language elements variations from ORACLE to Postgresql.
+*  Converting SQL language elements variations from ORACLE to PostgreSQL.
 *  Datetime interval expressions need to be refactored.
-*  Data Types variations  from ORACLE to Postgresql.
-*  SELECT Statements from ORACLE to Postgresql need to be refactored.
-*  CREATE TABLE statement from ORACLE to Postgresql need to be refactored
+*  Data Types variations  from ORACLE to PostgreSQL.
+*  SELECT Statements from ORACLE to PostgreSQL need to be refactored.
+*  CREATE TABLE statement from ORACLE to PostgreSQL need to be refactored
 
 
 # Known issues
@@ -125,11 +125,10 @@ None
 
 # Limitations and potential enhancements
 Dependency : SQL Analyzer, & JEE Analyzer and AIP 8.3.3
-Limitation : ORACLEPostgresqlmigration will scan ORACLE *.sql ,*.java , *.properties file only as per parse definition Xml file.
-
-Below ORACLEPostgresqlmigration file extension is for code reference and modernization support only.
+Limitation : ORACLEPostgreSQLmigration will scan ORACLE *.sql ,*.java , *.properties file only as per parse definition Xml file.
 
 
 # Versions
 
 ## Version 1.0.0 Release Notes
+Initial Version created by Labs community
