@@ -85,7 +85,7 @@ Once registered (Manage Extension with Server Manager), this extension process .
 
 ## Source preparation and analysis configuration instructions
 Extension  will work  at application level (after all analyzers)
-
+Check that there are no errors/warnings in the applicationextensions*.log file.
 
  
 ## Analysis Dependency 
