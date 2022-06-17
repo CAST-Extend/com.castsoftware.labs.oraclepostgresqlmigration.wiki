@@ -132,3 +132,6 @@ Limitation : ORACLEPostgreSQLmigration will scan ORACLE *.sql ,*.java , *.proper
 
 ## Version 1.0.0 Release Notes
 Initial Version created by Labs community
+
+## Version 1.0.1 Release Notes
+Fixed issue with Reference Finder.
